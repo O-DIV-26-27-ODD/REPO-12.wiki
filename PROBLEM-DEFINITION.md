@@ -1,3 +1,5 @@
+**QUESTION AND ANSWER**
+
 | Questions | Answers | Objective | Function | constraint |
 | :--- | :--- | :---: | :---: | :---: |
 | Can this project be made under a budget of 2000? | Yes | | | yes |
@@ -14,3 +16,13 @@
 | Will the fragrance containers be refillable? | Yes (user may add accordingly) | | yes | |
 | Will the device be portable? | Yes (Easy to carry) | | yes | |
 | How much perfume will be released per spray? | 5 ml | | | yes |
+
+**IDENTIFYING CLIENT'S OBJECTIVES** 
+| Sl no. | Objectives |
+| :---: | :--- |
+| 1 | Fully automatic bot |
+| 2 | Lightweight |
+| 3 | Economical |
+| 4 | Eco-friendly |
+| 5 | Portable |
+| 6 | Easy to use |
