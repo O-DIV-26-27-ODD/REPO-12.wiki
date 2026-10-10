@@ -26,3 +26,16 @@
 | 4 | Eco-friendly |
 | 5 | Portable |
 | 6 | Easy to use |
+
+**PROBLEM DEFINITION** 
+<html>
+<body>
+Design a automatic perfume dispenser which is able to spray 5ml of perfume at every selected time interval (customized).The machine should be easily portable and user-friendly.The machine should be 6*2 inches and should have a spray radius of 10m. It should have three different sections,each containing a 500ml perfume container,with each section containing a different fragrance. The machine should work for 3 hours without heating. It should contain a speaker with features such as rotation,fogging,and RGB lighting.The outer material should be made of fibre and should be capable of sensing the presence of a person within a 15 m radius.
+
+
+
+
+
+<!--EndFragment-->
+</body>
+</html> 
