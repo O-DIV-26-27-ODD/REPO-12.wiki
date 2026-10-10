@@ -1,4 +1,4 @@
-# Activity 1 – Functions from User and Designer Perspective
+# 4.1 – Functions from User and Designer Perspective
 ## Team 12 – Automatic Perfume Dispenser
 
 | TEAM 12 | Functions from User Perspective | Functions from Designer Perspective |
