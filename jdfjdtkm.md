@@ -29,5 +29,4 @@ Task 3 : Justification for the scores given |   |   |  
   | Cost | (+) | Simple single-tank circuit without LCD/OLED screens keeps raw material costs low |   |   |   |  
 
 <!--EndFragment-->
-</body>
-</html>
+<
