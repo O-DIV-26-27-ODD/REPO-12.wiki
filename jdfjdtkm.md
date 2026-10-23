@@ -1,5 +1,4 @@
 
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Task 3 : Justification for the scores given |   |   |  
 -- | -- | -- | --
   | Design No. | Objective | Score Allocated | Justification for the Score |   |   |   |  
